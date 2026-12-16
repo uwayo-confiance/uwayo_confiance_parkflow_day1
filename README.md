@@ -1,2 +1,2 @@
 # uwayo_confiance_parkflow_day1
-PARK_FLOW_DAY1FRINTEND
+PARK_FLOW_DAY1FRONTEND
